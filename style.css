@@ -1,0 +1,115 @@
+body {
+  font-family: 'Times New Roman', Times, serif;
+  background: #f4f6f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.form-container {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 350px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+label {
+  font-weight: bold;
+  margin-top: 10px;
+  display: block;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #007BFF;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-bottom: 8px;
+  display: block;
+}
+.terms {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.terms label {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.terms input[type="checkbox"] {
+  margin-right: 8px; /* space between checkbox and text */
+}
+.form-group.terms {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* space between checkbox and text */
+  margin-top: 10px;
+}
+
+.form-group.terms label {
+  display: flex;
+  align-items: center;
+  font-weight: bold; /* remove bold if you don’t want */
+  white-space: nowrap; /* prevents breaking into new line */
+}
+body {
+  background: url("https://img.olympics.com/images/image/private/t_s_16_9_g_auto/t_s_w2440/f_auto/primary/tzttsabnun4bqap65lw9") 
+              no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif, sans-serif;
+  height: 100vh; /* ensure full screen */
+}
+
+/* ✅ Registration form box */
+.form-container {
+  background: rgba(186, 180, 180, 0.95);
+  padding: 25px;
+  border-radius: 10px;
+  width: 380px;  /* little wider */
+  max-height: 90vh; /* keep within screen */
+  overflow-y: auto; /* scroll if content is large */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+
+  position: fixed;   /* stays even if page scrolls */
+  top: 50%;          /* vertical center */
+  right: 40px;       /* space from right edge */
+  transform: translateY(-50%);
+}
+
+

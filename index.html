@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>KPR Marathon Registration</h2>
+    <form id="registrationForm">
+      
+      <label for="fullname">Full Name:</label>
+      <input type="text" id="fullname" name="fullname" required>
+      <span class="error" id="fullnameError"></span>
+
+      <label for="email">Email ID:</label>
+      <input type="email" id="email" name="email" required>
+      <span class="error" id="emailError"></span>
+
+      <label for="phone">Phone Number:</label>
+      <input type="text" id="phone" name="phone" required>
+      <span class="error" id="phoneError"></span>
+
+      <label for="zipcode">Zip Code / PIN Code:</label>
+      <input type="text" id="zipcode" name="zipcode" required>
+      <span class="error" id="zipcodeError"></span>
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required>
+      <span class="error" id="dobError"></span>
+
+      <!-- ✅ Address Section -->
+      <label for="address">Street Address:</label>
+      <input type="text" id="address" name="address" required>
+      <span class="error" id="addressError"></span>
+
+      <label for="city">City:</label>
+      <input type="text" id="city" name="city" required>
+      <span class="error" id="cityError"></span>
+
+      <label for="state">State:</label>
+      <input type="text" id="state" name="state" required>
+      <span class="error" id="stateError"></span>
+
+      <label for="country">Country:</label>
+      <input type="text" id="country" name="country" required>
+      <span class="error" id="countryError"></span>
+
+      <label for="year">Year of Study:</label>
+      <select id="year" name="year" required>
+        <option value="">--Select Year--</option>
+        <option value="1">1st Year</option>
+        <option value="2">2nd Year</option>
+        <option value="3">3rd Year</option>
+        <option value="4">4th Year</option>
+      </select>
+      <span class="error" id="yearError"></span>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" required>
+      <span class="error" id="passwordError"></span>
+
+      <label for="confirmPassword">Confirm Password:</label>
+      <input type="password" id="confirmPassword" name="confirmPassword" required>
+      <span class="error" id="confirmPasswordError"></span>
+
+      <!-- ✅ Terms & Conditions -->
+      <div class="form-group terms">
+        <label>
+          <input type="checkbox" id="terms" name="terms" required>
+          <strong>I agree to the Terms and Conditions</strong>
+        </label>
+        <span class="error" id="termsError"></span>
+      </div>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
